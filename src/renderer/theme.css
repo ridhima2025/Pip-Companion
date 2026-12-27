@@ -1,0 +1,49 @@
+:root {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color-scheme: dark;
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+* { box-sizing: border-box; }
+body, #root, .desktop { width: 100vw; height: 100vh; overflow: hidden; }
+.desktop { position: relative; }
+[data-theme="frost"] {
+  --accent: #92d6ff;
+  --deep: #548af7;
+  --hue: 0deg;
+  --ink: #111d35;
+}
+[data-theme="lilac"] {
+  --accent: #cfb6ff;
+  --deep: #9267ef;
+  --hue: 42deg;
+  --ink: #211934;
+}
+[data-theme="rose"] {
+  --accent: #ffb3ce;
+  --deep: #e467a1;
+  --hue: 92deg;
+  --saturation: .61;
+  --ink: #2b182a;
+}
+[data-theme="mint"] {
+  --accent: #8aecd9;
+  --deep: #30b6b5;
+  --hue: -49deg;
+  --ink: #10272d;
+}
+button, input { font: inherit; }
+button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  white-space: nowrap;
+  -webkit-app-region: no-drag;
+}
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }

@@ -1,0 +1,26 @@
+{
+  "name": "pip-live",
+  "displayName": "Pip · Live Coding",
+  "description": "Gentle explanations for persistent editor diagnostics, delivered to your local Pip companion.",
+  "version": "0.2.0",
+  "publisher": "pip-companion",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": { "vscode": "^1.96.0" },
+  "categories": ["Education", "Linters"],
+  "main": "./dist/extension.cjs",
+  "icon": "dist/icon.png",
+  "files": ["dist/extension.cjs", "dist/icon.png", "README.md"],
+  "extensionKind": ["ui"],
+  "capabilities": {
+    "untrustedWorkspaces": { "supported": true },
+    "virtualWorkspaces": { "supported": false }
+  },
+  "activationEvents": ["onStartupFinished"],
+  "contributes": {
+    "commands": [
+      { "command": "pipLive.status", "category": "Pip", "title": "Show Connection Status" },
+      { "command": "pipLive.reconnect", "category": "Pip", "title": "Reconnect to Desktop" }
+    ]
+  }
+}
